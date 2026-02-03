@@ -1,1 +1,4 @@
 /target
+/src/generated_consts.rs
+
+word_somewhat_prepared.txt
