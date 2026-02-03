@@ -1,0 +1,1 @@
+pub const DYNAMIC_VERSION : & str = "1.2.3" ; pub const ARRAY : [i32 ; 3] = [1i32 , 2i32 , 12347i32] ; pub fn generated_hello () { println ! ("Hello from the generated code!") ; }
